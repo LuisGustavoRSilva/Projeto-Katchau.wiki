@@ -1,1 +1,0 @@
-![](https://www.altexsoft.com/media/2020/01/word-image-67.png)
