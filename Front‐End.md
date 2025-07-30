@@ -1,1 +1,1 @@
-![](https://images.app.goo.gl/B9rNuJpqRcqMaZMq7)
+![](https://www.altexsoft.com/media/2020/01/word-image-67.png)
