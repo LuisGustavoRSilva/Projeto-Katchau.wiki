@@ -8,6 +8,9 @@
 * Bootstrap 5: Framework CSS para componentes responsivos e layout
 * Font Awesome / Google Fonts: Ícones e tipografia
 
+***
+
+
 🗺️ Sitemap – Estrutura das Páginas
 index.html               → Página Inicial
 ├─ hardware.html         → Hardware
@@ -22,6 +25,9 @@ index.html               → Página Inicial
 ├─ usuario.html          → Usuário / Login
 ├─ contato-footer        → Contato (rodapé)
 └─ info-footer           → Informações (rodapé)
+
+***
+
 
 📐 Organização dos Arquivos
 /katchau/
@@ -48,6 +54,9 @@ index.html               → Página Inicial
     ├── usuario.html
     └── contato.html
 
+***
+
+
 
 🧠 Aplicação dos Princípios SOLID no Front-End
 ✅ S – Responsabilidade Única (Single Responsibility Principle)
@@ -62,11 +71,17 @@ index.html               → Página Inicial
 ✅ D – Inversão de Dependência (Dependency Inversion Principle)
 * A lógica principal do JS interage com elementos da DOM via eventos desacoplados, evitando dependência direta de estrutura HTML.
 
+***
+
+
 🧪 Boas Práticas e Testes Visuais
 * Responsividade garantida com Bootstrap Grid System
 * Semântica HTML5 aplicada para SEO e acessibilidade
 * Testado em navegadores modernos: Chrome, Firefox e Edge
 * Navegação intuitiva e layout consistente
+
+***
+
 
 📞 Contato & Contribuição
 Este projeto está em desenvolvimento acadêmico e pode ser expandido. Caso queira contribuir ou dar sugestões, entre em contato pela seção de Contato do site (contato-footer).
