@@ -1,0 +1,125 @@
+# 💻 Katchau - E-commerce de Informática
+
+Sistema de e-commerce focado em vendas de produtos de informática: periféricos, jogos e consoles.
+
+---
+
+## 📊 Estrutura do Banco de Dados (MySQL)
+
+O banco de dados do sistema é relacional e modelado em MySQL. Abaixo está a descrição de todas as tabelas, seus campos e relacionamentos.
+
+---
+
+### 🧑‍💻 Tabela: cliente
+
+| Campo            | Tipo       | Descrição                         |
+|------------------|------------|-----------------------------------|
+|  id_cliente      | INT (PK)   | Identificador único do cliente    |
+|  nome            | VARCHAR    | Nome completo do cliente          |
+|  cpf             | CHAR(11)   | CPF                               |
+|  email           | VARCHAR    | Email do cliente                  |
+|  telefone        | VARCHAR    | Telefone                          |
+|  data_nascimento | DATE       | Data de nascimento                |
+|  senha           | VARCHAR    | Senha (criptografada)             |
+|  id_endereco     | INT (FK)   | Endereço do cliente               |
+
+---
+
+### 🏠 Tabela:  endereco 
+
+| Campo            | Tipo       | Descrição                         |
+|------------------|------------|-----------------------------------|
+|  id_endereco     | INT (PK)   | Identificador do endereço         |
+|  tipo_logradouro | VARCHAR    | Rua, Avenida etc.                 |
+|  logradouro      | VARCHAR    | Nome da rua                       |
+|  numero          | VARCHAR    | Número da residência              |
+|  complemento     | VARCHAR    | Apto, bloco, etc                  |
+|  cep             | CHAR(8)    | Código postal                     |
+|  bairro          | VARCHAR    | Bairro                            |
+|  cidade          | VARCHAR    | Cidade                            |
+|  uf              | CHAR(2)    | Estado                            |
+
+---
+
+### 📦 Tabela:  estoque
+
+| Campo            | Tipo       | Descrição                         |
+|------------------|------------|-----------------------------------|
+|  id_produto      | INT (FK)   | Produto vinculado                 |
+|  quantidade      | INT        | Quantidade disponível             |
+|  data_aquisicao  | DATE       | Data de entrada                   |
+|  marca           | VARCHAR    | Marca do produto                  |
+|  nome_produto    | VARCHAR    | Nome no estoque                   |
+|  tipo_produto    | ENUM       | periférico, jogo, console         |
+
+---
+
+### 👨‍💼 Tabela:  funcionario
+
+| Campo            | Tipo       | Descrição                         |
+|------------------|------------|-----------------------------------|
+|  id_funcionario  | INT (PK)   | Identificador do funcionário      |
+|  nome            | VARCHAR    | Nome completo                     |
+|  cpf             | CHAR(11)   | CPF                               |
+|  email           | VARCHAR    | Email corporativo                 |
+|  telefone        | VARCHAR    | Telefone                          |
+|  id_endereco     | INT (FK)   | Endereço                          |
+|  cargo           | VARCHAR    | Cargo do funcionário              |
+|  salario         | DECIMAL    | Salário                           |
+
+---
+
+### 🛒 Tabela:  venda
+
+| Campo         | Tipo       | Descrição                          |
+|---------------|------------|------------------------------------|
+|  id_venda     | INT (PK)   | Identificador da venda            |
+|  id_cliente   | INT (FK)   | Cliente que realizou a compra     |
+|  data_hora    | DATETIME   | Data e hora da venda              |
+
+---
+
+### 📂 Tabela:  produto
+
+| Campo         | Tipo       | Descrição                          |
+|---------------|------------|------------------------------------|
+|  id_produto   | INT (PK)   | Identificador do produto           |
+|  nome         | VARCHAR    | Nome do produto                    |
+|  descricao    | TEXT       | Descrição detalhada                |
+|  preco        | DECIMAL    | Preço                              |
+|  foto1        | VARCHAR    | Caminho da imagem 1                |
+|  foto2        | VARCHAR    | Caminho da imagem 2                |
+|  foto3        | VARCHAR    | Caminho da imagem 3                |
+
+---
+
+### 📦 Tabela:  itens_vendidos
+
+| Campo         | Tipo       | Descrição                          |
+|---------------|------------|------------------------------------|
+|  id_venda     | INT (FK)   | Venda à qual pertence              |
+|  id_produto   | INT (FK)   | Produto vendido                    |
+|  quantidade   | INT        | Quantidade                         |
+
+---
+
+### 💳 Tabela:  pagamentos
+
+| Campo         | Tipo       | Descrição                          |
+|---------------|------------|------------------------------------|
+|  id_venda     | INT (FK)   | Venda relacionada                  |
+|  total_pagar  | DECIMAL    | Valor total da venda               |
+
+---
+
+## 🔁 Relacionamentos
+
+-  cliente.id_endereco  →  endereco.id_endereco
+-  funcionario.id_endereco  →  endereco.id_endereco
+-  estoque.id_produto  →  produto.id_produto
+-  venda.id_cliente  →  cliente.id_cliente
+-  itens_vendidos.id_venda  →  venda.id_venda
+-  itens_vendidos.id_produto  →  produto.id_produto
+-  pagamentos.id_venda  →  venda.id_venda
+
+---
