@@ -4,7 +4,7 @@
 
 * HTML5: Estrutura das páginas
 * CSS3: Estilização personalizada
-* JavaScript Vanilla: Interatividade e lógica de frontend
+* JavaScript: Interatividade e lógica de frontend
 * Bootstrap 5: Framework CSS para componentes responsivos e layout
 * Font Awesome / Google Fonts: Ícones e tipografia
 
@@ -56,22 +56,6 @@ index.html               → Página Inicial
 
 ***
 
-
-
-🧠 Aplicação dos Princípios SOLID no Front-End
-✅ S – Responsabilidade Única (Single Responsibility Principle)
-* Cada página HTML tem uma única função específica.
-* Arquivos CSS e JS separados mantêm suas responsabilidades: estilo e comportamento, respectivamente.
-✅ O – Aberto/Fechado (Open/Closed Principle)
-* Componentes Bootstrap e scripts JS são reutilizáveis e podem ser estendidos sem alterar o original.
-✅ L – Substituição de Liskov (Liskov Substitution Principle)
-* Componentes reutilizáveis (como cards de produtos) seguem padrões que permitem substituição sem erros.
-✅ I – Segregação de Interfaces (Interface Segregation Principle)
-* As funcionalidades da UI estão divididas em módulos pequenos e específicos (ex: login.js, carrinho.js).
-✅ D – Inversão de Dependência (Dependency Inversion Principle)
-* A lógica principal do JS interage com elementos da DOM via eventos desacoplados, evitando dependência direta de estrutura HTML.
-
-***
 
 
 🧪 Boas Práticas e Testes Visuais
