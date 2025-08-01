@@ -5,7 +5,6 @@
 📦  Documentação Back-End – Katchau e-commerce de informática
 
 ***
-!https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Captura_solidtypescript900.png?raw=true!
 
 🛠️ Tecnologias Utilizadas
 
@@ -138,3 +137,5 @@ npm install
 
 # Rodar em modo desenvolvimento
 npm run dev
+
+!https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Captura_solidtypescript900.png?raw=true!
