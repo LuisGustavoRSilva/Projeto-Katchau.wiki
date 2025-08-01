@@ -8,12 +8,19 @@
 !https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Captura_solidtypescript900.png?raw=true!
 
 🛠️ Tecnologias Utilizadas
+
 Node.js – Ambiente de execução JavaScript no servidor
+
 TypeScript – Superset do JavaScript com tipagem estática
+
 JavaScript – Linguagem base para scripts
+
 MySQL – Banco de dados relacional
+
 Bcrypt – Criptografia de senhas
+
 JSON – Formato de troca de dados
+
 Express.js – Framework minimalista para Node.js
 
 
