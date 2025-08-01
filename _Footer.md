@@ -1,1 +1,0 @@
-![](https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/katchau-img.png?raw=true)
