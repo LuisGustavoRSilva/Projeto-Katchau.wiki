@@ -11,6 +11,7 @@ Sistema de e-commerce focado em vendas de produtos de informática: periféricos
 O banco de dados do sistema é relacional e modelado em MySQL. Abaixo está a descrição de todas as tabelas, seus campos e relacionamentos.
 
 ---
+!https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20projeto%20integrador/katchau-diag.png?raw=true!
 
 ### 🧑‍💻 Tabela: cliente
 
@@ -125,4 +126,3 @@ O banco de dados do sistema é relacional e modelado em MySQL. Abaixo está a de
 -  pagamentos.id_venda  →  venda.id_venda
 
 ---
-!https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20projeto%20integrador/katchau-diag.png?raw=true!
