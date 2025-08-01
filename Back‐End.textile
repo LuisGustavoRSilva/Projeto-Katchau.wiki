@@ -5,23 +5,17 @@
 📦  Documentação Back-End – Katchau e-commerce de informática
 
 ***
+!https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Captura_solidtypescript900.png?raw=true!
 
 🛠️ Tecnologias Utilizadas
 Node.js – Ambiente de execução JavaScript no servidor
-
 TypeScript – Superset do JavaScript com tipagem estática
-
-JavaScript (ES6+) – Linguagem base para scripts
-
+JavaScript – Linguagem base para scripts
 MySQL – Banco de dados relacional
-
 Bcrypt – Criptografia de senhas
-
 JSON – Formato de troca de dados
-
 Express.js – Framework minimalista para Node.js
 
-***
 
 ⚙️ Estrutura de Pastas
 
