@@ -1,8 +1,10 @@
-![](https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20vr%204/img/logo.png?raw=true)
+!https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20projeto%20integrador/img/logo.png?raw=true!
 
 
 
 📦  Documentação Back-End – Katchau e-commerce de informática
+
+***
 
 🛠️ Tecnologias Utilizadas
 Node.js – Ambiente de execução JavaScript no servidor
