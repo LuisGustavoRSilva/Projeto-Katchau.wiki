@@ -1,1 +1,0 @@
-![](https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20projeto%20integrador/katchau-diag.png?raw=true)
