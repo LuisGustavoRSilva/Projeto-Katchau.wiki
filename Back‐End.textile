@@ -1,0 +1,137 @@
+![](https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20vr%204/img/logo.png?raw=true)
+
+
+
+📦  Documentação Back-End – Katchau e-commerce de informática
+
+🛠️ Tecnologias Utilizadas
+Node.js – Ambiente de execução JavaScript no servidor
+
+TypeScript – Superset do JavaScript com tipagem estática
+
+JavaScript (ES6+) – Linguagem base para scripts
+
+MySQL – Banco de dados relacional
+
+Bcrypt – Criptografia de senhas
+
+JSON – Formato de troca de dados
+
+Express.js – Framework minimalista para Node.js
+
+***
+
+⚙️ Estrutura de Pastas
+
+katchau-backend/
+├── src/
+│   ├── controllers/
+│   ├── routes/
+│   ├── services/
+│   ├── models/
+│   ├── middlewares/
+│   ├── database/
+│   ├── utils/
+│   ├── types/
+│   └── index.ts
+├── .env
+├── tsconfig.json
+├── package.json
+└── README.md
+
+***
+
+🧱 Princípios SOLID Aplicados
+S — Single Responsibility Principle (Responsabilidade Única)
+Cada módulo ou classe tem uma única responsabilidade.
+Exemplo: ClienteController.ts cuida apenas das requisições dos clientes.
+
+O — Open/Closed Principle (Aberto/Fechado)
+Os módulos estão abertos para extensão, mas fechados para modificação.
+Exemplo: os serviços podem ser estendidos sem alterar sua lógica principal.
+
+L — Liskov Substitution Principle (Substituição de Liskov)
+As subclasses podem ser substituídas pelas classes base.
+Exemplo: interfaces implementadas corretamente com classes de serviços.
+
+I — Interface Segregation Principle (Segregação de Interfaces)
+Interfaces específicas são aplicadas por módulos específicos.
+Exemplo: interfaces separadas para Cliente, Produto, Estoque.
+
+D — Dependency Inversion Principle (Inversão de Dependência)
+Módulos de alto nível não dependem de módulos de baixo nível diretamente.
+Exemplo: uso de injeção de dependência com serviços desacoplados.
+
+***
+
+🔐 Segurança
+Bcrypt é utilizado para criptografar senhas dos usuários antes de armazenar no banco de dados.
+
+Validação de entrada e sanitização para evitar injeção SQL e XSS.
+
+Uso de tokens JWT para autenticação (se aplicável).
+
+***
+
+📡 API Endpoints (REST)
+Cliente
+Método	Rota	Descrição
+GET	/api/v1/clientes	Lista todos os clientes
+POST	/api/v1/clientes	Cria um novo cliente
+GET	/api/v1/clientes/:id	Busca cliente por ID
+PUT	/api/v1/clientes/:id	Atualiza dados do cliente
+DELETE	/api/v1/clientes/:id	Remove um cliente
+
+Produto
+Método	Rota	Descrição
+GET	/api/v1/produtos	Lista todos os produtos
+POST	/api/v1/produtos	Cadastra novo produto
+
+(Demais recursos como estoque, pedidos e entrega seguem o mesmo padrão.)
+
+***
+
+🗃️ Conexão com o Banco de Dados
+Utiliza MySQL via biblioteca mysql2
+
+Arquivo de conexão: database/connection.ts
+
+Exemplo de query segura:
+
+const [rows] = await db.query('SELECT * FROM clientes WHERE id = ?', [id]);
+
+***
+
+🔄 Serialização JSON
+Todas as respostas da API são retornadas em formato JSON:
+
+{
+  "id": 1,
+  "nome": "Eder Silva",
+  "email": "eder@katchau.com",
+  "cpf": "000.000.000-00"
+}
+
+***
+
+🧪 Testes
+Testes unitários com Jest (caso esteja usando)
+
+Testes de integração com Supertest
+
+Mocks para simular interações com banco e serviços
+
+***
+
+📥 Instalação e Execução
+
+# Clonar o repositório
+git clone https://github.com/seuusuario/katchau-backend.git
+
+# Instalar dependências
+npm install
+
+# Configurar o banco (editar arquivo .env)
+
+# Rodar em modo desenvolvimento
+npm run dev
