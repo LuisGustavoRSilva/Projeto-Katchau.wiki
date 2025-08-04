@@ -18,7 +18,6 @@ index.html               → Página Inicial
 ├─ hardware.html         → Hardware
 ├─ consoles.html         → Consoles
 ├─ perifericos.html      → Periféricos
-├─ keys.html             → Keys
 ├─ computadores.html     → Computadores
 ├─ jogos.html            → Jogos
 ├─ produto.html          → Página de Produto
@@ -46,8 +45,7 @@ index.html               → Página Inicial
 └── pages/
     ├── hardware.html
     ├── consoles.html
-    ├── perifericos.html
-    ├── keys.html
+    ├── perifericos.html    
     ├── computadores.html
     ├── jogos.html
     ├── produto.html
@@ -67,7 +65,3 @@ index.html               → Página Inicial
 * Navegação intuitiva e layout consistente
 
 ***
-
-
-📞 Contato & Contribuição
-Este projeto está em desenvolvimento acadêmico e pode ser expandido. Caso queira contribuir ou dar sugestões, entre em contato pela seção de Contato do site (contato-footer).
