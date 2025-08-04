@@ -1,3 +1,4 @@
+![](https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20vr%204/img/logo.png?raw=true)
 * **2**. Estrutura do Projeto
 * **O projeto está organizado em pastas que representam diferentes camadas de aplicação:**
 
