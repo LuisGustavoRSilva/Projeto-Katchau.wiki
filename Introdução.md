@@ -1,2 +1,3 @@
+![](https://github.com/LuisGustavoRSilva/Projeto-Katchau/blob/main/Katchau%20vr%204/img/logo.png?raw=true)
 * **1**. **Introdução**
 * Este documento descreve a arquitetura e os componentes de um projeto desenvolvido utilizando TypeScript, com foco em gerenciamento de vendas, estoque, clientes, funcionários e produtos. O projeto segue uma estrutura bem organizada, dividida em camadas claras para facilitar a manutenção e escalabilidade.
